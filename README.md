@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Manik%20Bodamwad&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Building%20AI%20systems%20that%20are%20measurable%2C%20affordable%20and%20reliable&descAlignY=62&descSize=17" alt="Manik Bodamwad" width="100%" />
 
 <a href="https://github.com/ManikBodamwad">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=720&lines=2+open-source+libraries+live+on+PyPI;1%2C300%2B+downloads+from+real+developers;4+production+apps+deployed+and+live;LLM+%26+RAG+engineering%2C+agents%2C+evals+and+cost+control" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=720&lines=3+open-source+libraries+live+on+PyPI;8%2C000%2B+downloads+from+real+developers;4+production+apps+deployed+and+live;LLM+%26+RAG+engineering%2C+agents%2C+evals+and+cost+control" alt="Typing animation" />
 </a>
 
 </div>
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-| 2 | 1,300+ | 4 | 50+ |
+| 3 | 8,000+ | 4 | 50+ |
 |:---:|:---:|:---:|:---:|
 | **libraries published on PyPI** | **total downloads** | **live deployed apps** | **LLM models priced in my cost-tracking library** |
 
@@ -43,6 +43,17 @@
       <a href="https://pypi.org/project/llm-cost-track/"><img src="https://img.shields.io/pypi/dm/llm-cost-track?style=for-the-badge&logo=pypi&logoColor=white&label=downloads%2Fmonth" alt="downloads per month" /></a>
       <br /><br />
       <code>pip install llm-cost-track</code> &nbsp;·&nbsp; <a href="https://github.com/ManikBodamwad/LLMTracker">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://pypi.org/project/agentic-sre-gateway/">agentic-sre-gateway</a></h3>
+      An SRE-style API gateway for LLMs: complexity-based routing between fast and frontier models, Redis semantic caching (identical requests are served at zero LLM cost), timeout-based failover when a provider errors or hangs, a 50 requests/minute token-bucket rate limiter, and Prometheus latency, cost and cache-hit metrics with a live dashboard.
+      <br /><br />
+      <a href="https://pypi.org/project/agentic-sre-gateway/"><img src="https://img.shields.io/pypi/v/agentic-sre-gateway?style=for-the-badge&logo=pypi&logoColor=white&label=version" alt="version" /></a>
+      <a href="https://pypi.org/project/agentic-sre-gateway/"><img src="https://img.shields.io/pypi/dm/agentic-sre-gateway?style=for-the-badge&logo=pypi&logoColor=white&label=downloads%2Fmonth" alt="downloads per month" /></a>
+      <br /><br />
+      <code>pip install agentic-sre-gateway</code> &nbsp;·&nbsp; <a href="https://github.com/ManikBodamwad/LLM-Latency-Cost-Router">Source</a>
     </td>
   </tr>
 </table>
@@ -90,13 +101,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManikBodamwad/LLM-Latency-Cost-Router">LLM Latency and Cost Router</a></h3>
-      An SRE-style LLM gateway: complexity-based routing between fast and frontier models, Redis semantic caching (identical requests are served at zero LLM cost), timeout-based failover, a 50 requests/minute token-bucket rate limiter, and Prometheus latency, cost and cache-hit metrics.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/ManikBodamwad/CI-CD-Agent">CI/CD Log Analyzer Agent</a></h3>
       An agent that reads failed GitHub Actions runs, trims logs to just the failure windows to save tokens, asks Gemini for the root cause, and comments a suggested fix on the pull request.
       <br /><br />
