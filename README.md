@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=720&lines=3+open-source+libraries+live+on+PyPI;8%2C000%2B+downloads+from+real+developers;4+production+apps+deployed+and+live;LLM+%26+RAG+engineering%2C+agents%2C+evals+and+cost+control" alt="Typing animation" />
 </a>
 
+<a href="https://www.linkedin.com/in/manik-bodamwad-814b331a6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
 </div>
 
 ---
@@ -140,5 +142,15 @@
 - [Tokyo Olympics analytics on Azure](https://github.com/ManikBodamwad/Tokyo-Olympics_Azure)
 - [IoT-based smart agriculture using ML and DL](https://github.com/ManikBodamwad/FinalFYP)
 - [T20 World Cup player analytics (Power BI)](https://github.com/ManikBodamwad/T20-World-Cup-Data-Analytics)
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/manik-bodamwad-814b331a6/"><img src="https://img.shields.io/badge/LinkedIn-manik--bodamwad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
