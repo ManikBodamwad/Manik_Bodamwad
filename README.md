@@ -7,6 +7,7 @@
 </a>
 
 <a href="https://www.linkedin.com/in/manik-bodamwad-814b331a6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://manik-bodamwad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-manik--bodamwad.vercel.app-636B2F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -150,6 +151,7 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/manik-bodamwad-814b331a6/"><img src="https://img.shields.io/badge/LinkedIn-manik--bodamwad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://manik-bodamwad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-manik--bodamwad.vercel.app-636B2F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
