@@ -33,7 +33,7 @@
       A CI/CD quality gate for RAG systems. On every pull request it runs Ragas metrics with an LLM judge, scores token efficiency, compares against configurable thresholds, pushes trends to Grafana, and fails the build when quality regresses, so a hallucinating chatbot never reaches production.
       <br /><br />
       <a href="https://pypi.org/project/rag-eval-gate/"><img src="https://img.shields.io/pypi/v/rag-eval-gate?style=for-the-badge&logo=pypi&logoColor=white&label=version" alt="version" /></a>
-      <a href="https://pypi.org/project/rag-eval-gate/"><img src="https://img.shields.io/pypi/dm/rag-eval-gate?style=for-the-badge&logo=pypi&logoColor=white&label=downloads%2Fmonth" alt="downloads per month" /></a>
+      <a href="https://pypi.org/project/rag-eval-gate/"><img src="https://img.shields.io/badge/downloads-2%2C500%2B-2b7bb9?style=for-the-badge&logo=pypi&logoColor=white" alt="2,500+ downloads" /></a>
       <br /><br />
       <code>pip install rag-eval-gate</code> &nbsp;·&nbsp; <a href="https://github.com/ManikBodamwad/RAG-EVAL">Source</a>
     </td>
@@ -42,7 +42,7 @@
       Per-feature LLM cost attribution. Tag any code path with a context manager and it records tokens, latency and cost for OpenAI, Anthropic and LiteLLM calls (sync, async and streaming), prices 50+ models including prompt caching, and fires per-feature budget alerts.
       <br /><br />
       <a href="https://pypi.org/project/llm-cost-track/"><img src="https://img.shields.io/pypi/v/llm-cost-track?style=for-the-badge&logo=pypi&logoColor=white&label=version" alt="version" /></a>
-      <a href="https://pypi.org/project/llm-cost-track/"><img src="https://img.shields.io/pypi/dm/llm-cost-track?style=for-the-badge&logo=pypi&logoColor=white&label=downloads%2Fmonth" alt="downloads per month" /></a>
+      <a href="https://pypi.org/project/llm-cost-track/"><img src="https://img.shields.io/badge/downloads-3%2C500%2B-2b7bb9?style=for-the-badge&logo=pypi&logoColor=white" alt="3,500+ downloads" /></a>
       <br /><br />
       <code>pip install llm-cost-track</code> &nbsp;·&nbsp; <a href="https://github.com/ManikBodamwad/LLMTracker">Source</a>
     </td>
@@ -53,7 +53,7 @@
       An SRE-style API gateway for LLMs: complexity-based routing between fast and frontier models, Redis semantic caching (identical requests are served at zero LLM cost), timeout-based failover when a provider errors or hangs, a 50 requests/minute token-bucket rate limiter, and Prometheus latency, cost and cache-hit metrics with a live dashboard.
       <br /><br />
       <a href="https://pypi.org/project/agentic-sre-gateway/"><img src="https://img.shields.io/pypi/v/agentic-sre-gateway?style=for-the-badge&logo=pypi&logoColor=white&label=version" alt="version" /></a>
-      <a href="https://pypi.org/project/agentic-sre-gateway/"><img src="https://img.shields.io/pypi/dm/agentic-sre-gateway?style=for-the-badge&logo=pypi&logoColor=white&label=downloads%2Fmonth" alt="downloads per month" /></a>
+      <a href="https://pypi.org/project/agentic-sre-gateway/"><img src="https://img.shields.io/badge/downloads-2%2C000%2B-2b7bb9?style=for-the-badge&logo=pypi&logoColor=white" alt="2,000+ downloads" /></a>
       <br /><br />
       <code>pip install agentic-sre-gateway</code> &nbsp;·&nbsp; <a href="https://github.com/ManikBodamwad/LLM-Latency-Cost-Router">Source</a>
     </td>
